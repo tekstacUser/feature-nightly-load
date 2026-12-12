@@ -1,6 +1,7 @@
 -- Lab 7: Snowflake Trail observability
 -- Feature branch: feature/nightly-load
 
+
 CREATE OR REPLACE PROCEDURE ACME_LAB.OPS.NIGHTLY_LOAD(
     P_FORCE_FAILURE BOOLEAN
 )
